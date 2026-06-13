@@ -1,0 +1,6 @@
+{
+  "name": "Firebase Google Auth Demo",
+  "description": "A modern React web application demonstrating secure Google Authentication using Firebase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
